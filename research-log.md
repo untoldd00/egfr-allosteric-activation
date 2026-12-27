@@ -6,12 +6,25 @@ Dec 27, 2026
 
 The working plan is one combined paper: EGFR activation first, then ligand bias built on top of it. The research question is option A below. Its thesis wording is still a draft.
 
+The paper is 5,000 words in MLA style, due Jan 3, 2027.
+
 Still to decide:
 
-- [ ] Assignment length, which sets how many bias mechanisms fit
-- [ ] Citation style
-- [ ] Due date
 - [ ] Final wording of the thesis
+- [ ] Whether the 5,000 words include the Works Cited list
+
+## Plan to January 3
+
+The daily word counts add up to 5,000 by January 1, which leaves January 2 for revision.
+
+- [ ] **Dec 27:** read papers 1 and 2, settle the thesis
+- [ ] **Dec 28:** read papers 3 and 4, write section 2 (1,100 words)
+- [ ] **Dec 29:** read papers 5 and 6, write sections 3 and 4 (1,050 words)
+- [ ] **Dec 30:** read papers 7, 8 and 9, write section 5 (750 words)
+- [ ] **Dec 31:** write sections 6 and 7 (1,400 words)
+- [ ] **Jan 1:** write the introduction and conclusion (700 words)
+- [ ] **Jan 2:** revise, then check every number, quote and citation against the papers
+- [ ] **Jan 3:** final proofread and submit
 
 ## Thesis options
 
@@ -27,17 +40,17 @@ The weak point in option A is the link between its halves. The bias papers mostl
 
 ## Draft outline (option A)
 
-1. **Introduction.** One receptor, seven activating ligands, different outcomes. End on the thesis.
-2. **The kinase switch.**
+1. **Introduction (400 words).** One receptor, seven activating ligands, different outcomes. End on the thesis.
+2. **The kinase switch (1,100 words).**
    - The kinase domain is autoinhibited on its own (Zhang 2006).
    - The activator’s C-lobe docks on the receiver’s N-lobe, much as cyclin activates a CDK (Zhang 2006).
    - The juxtamembrane segment strengthens the dimer (Jura 2009).
-3. **From ligand to kinase.** Ligand binding outside is coupled to the transmembrane helices, juxtamembrane segments and kinases (Endres 2013; Arkhipov 2013).
-4. **What counts as ligand bias.** Separate bias from potency and partial agonism (Karl 2020).
-5. **Explanation 1: dimer stability and lifetime.** Weak epiregulin and epigen dimers go with longer signaling (Freed 2017).
-6. **Explanation 2: dimer shape.** EGF and TGF-α both bind tightly but favor different conformations (Huang 2021; Doerner 2015).
-7. **Testing the explanations.** Bias measured without downstream feedback (Wirth 2023), and glioblastoma mutations that erase ligand discrimination (Hu 2022).
-8. **Limits and conclusion.** Whether stability and shape are separate causes, and what experiment could tell them apart.
+3. **From ligand to kinase (650 words).** Ligand binding outside is coupled to the transmembrane helices, juxtamembrane segments and kinases (Endres 2013; Arkhipov 2013).
+4. **What counts as ligand bias (400 words).** Separate bias from potency and partial agonism (Karl 2020).
+5. **Explanation 1: dimer stability and lifetime (750 words).** Weak epiregulin and epigen dimers go with longer signaling (Freed 2017).
+6. **Explanation 2: dimer shape (750 words).** EGF and TGF-α both bind tightly but favor different conformations (Huang 2021; Doerner 2015).
+7. **Testing the explanations (650 words).** Bias measured without downstream feedback (Wirth 2023), and glioblastoma mutations that erase ligand discrimination (Hu 2022).
+8. **Limits and conclusion (300 words).** Whether stability and shape are separate causes, and what experiment could tell them apart.
 
 ## Reading order
 
@@ -97,8 +110,42 @@ Residue numbers differ between papers. Older EGFR papers number the mature prote
 
 Freed emphasizes how strong and long-lived the dimer is. Huang points out that this leaves EGF versus TGF-α unexplained, since both bind tightly. The two may be compatible: stability could separate weak ligands from strong ones, while shape separates the strong ones. That reading is a working idea for this paper, not a conclusion from either study.
 
+## Works Cited (MLA)
+
+Keep only the papers the final draft cites. In the text, MLA uses author and page, such as (Freed et al. 684), with “et al.” for three or more authors. Take page numbers from the published version, because the free manuscript copies can be paged differently.
+
+Arkhipov, Anton, et al. “Architecture and Membrane Interactions of the EGF Receptor.” *Cell*, vol. 152, no. 3, 2013, pp. 557-69. https://doi.org/10.1016/j.cell.2012.12.030.
+
+Doerner, Amy, et al. “Growth Factor Identity Is Encoded by Discrete Coiled-Coil Rotamers in the EGFR Juxtamembrane Region.” *Chemistry & Biology*, vol. 22, no. 6, 2015, pp. 776-84. https://doi.org/10.1016/j.chembiol.2015.05.008.
+
+Endres, Nicholas F., et al. “Conformational Coupling across the Plasma Membrane in Activation of the EGF Receptor.” *Cell*, vol. 152, no. 3, 2013, pp. 543-56. https://doi.org/10.1016/j.cell.2012.12.032.
+
+Freed, Daniel M., et al. “EGFR Ligands Differentially Stabilize Receptor Dimers to Specify Signaling Kinetics.” *Cell*, vol. 171, no. 3, 2017, pp. 683-95.e18. https://doi.org/10.1016/j.cell.2017.09.017.
+
+Hu, Chun, et al. “Glioblastoma Mutations Alter EGFR Dimer Structure to Prevent Ligand Bias.” *Nature*, vol. 602, no. 7897, 2022, pp. 518-22. https://doi.org/10.1038/s41586-021-04393-3.
+
+Huang, Yongjian, et al. “A Molecular Mechanism for the Generation of Ligand-Dependent Differential Outputs by the Epidermal Growth Factor Receptor.” *eLife*, vol. 10, 2021, article e73218. https://doi.org/10.7554/eLife.73218.
+
+Jura, Natalia, et al. “Mechanism for Activation of the EGF Receptor Catalytic Domain by the Juxtamembrane Segment.” *Cell*, vol. 137, no. 7, 2009, pp. 1293-307. https://doi.org/10.1016/j.cell.2009.04.025.
+
+Karl, Kelly, et al. “Ligand Bias in Receptor Tyrosine Kinase Signaling.” *Journal of Biological Chemistry*, vol. 295, no. 52, 2020, pp. 18494-507. https://doi.org/10.1074/jbc.REV120.015190.
+
+Kovacs, Erika, et al. “A Structural Perspective on the Regulation of the Epidermal Growth Factor Receptor.” *Annual Review of Biochemistry*, vol. 84, 2015, pp. 739-64. https://doi.org/10.1146/annurev-biochem-060614-034402.
+
+Lemmon, Mark A., et al. “The EGFR Family: Not So Prototypical Receptor Tyrosine Kinases.” *Cold Spring Harbor Perspectives in Biology*, vol. 6, no. 4, 2014, article a020768. https://doi.org/10.1101/cshperspect.a020768.
+
+Macdonald-Obermann, Jennifer L., and Linda J. Pike. “Different Epidermal Growth Factor (EGF) Receptor Ligands Show Distinct Kinetics and Biased or Partial Agonism for Homodimer and Heterodimer Formation.” *Journal of Biological Chemistry*, vol. 289, no. 38, 2014, pp. 26178-88. https://doi.org/10.1074/jbc.M114.586826.
+
+Pascarelli, Stefano, et al. “Binding of Single-Mutant Epidermal Growth Factor (EGF) Ligands Alters the Stability of the EGF Receptor Dimer and Promotes Growth Signaling.” *Journal of Biological Chemistry*, vol. 297, no. 1, 2021, article 100872. https://doi.org/10.1016/j.jbc.2021.100872.
+
+Pike, Linda J. “Ligand Bias in the EGF Receptor System.” *Philosophical Transactions of the Royal Society B: Biological Sciences*, vol. 381, no. 1957, 2026, article 20250050. https://doi.org/10.1098/rstb.2025.0050.
+
+Wirth, Daniel, et al. “Quantification of Ligand and Mutation-Induced Bias in EGFR Phosphorylation in Direct Response to Ligand Binding.” *Nature Communications*, vol. 14, 2023, article 7579. https://doi.org/10.1038/s41467-023-42926-8.
+
+Zhang, Xuewu, et al. “An Allosteric Mechanism for Activation of the Kinase Domain of Epidermal Growth Factor Receptor.” *Cell*, vol. 125, no. 6, 2006, pp. 1137-49. https://doi.org/10.1016/j.cell.2006.05.013.
+
 ## Log
 
 | Date | Entry |
 | --- | --- |
-| 2026-12-27 | Chose activation as the starting point, with ligand bias as the second half. Found 15 sources, took detailed notes on 4, and drafted three thesis options and an outline. |
+| 2026-12-27 | Chose activation as the starting point, with ligand bias as the second half. Found 15 sources, took detailed notes on 4, and drafted three thesis options and an outline. Set the paper at 5,000 words, MLA, due January 3, then added word counts, a daily plan and an MLA Works Cited list. |
